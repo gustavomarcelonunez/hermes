@@ -42,7 +42,7 @@ model_names = {
     "openai_gpt4omini": "OpenAI – GPT-4o-mini",
     "openai/gpt-oss-120b": "Groq - GPT OSS 120B",
     "openai/gpt-oss-20b": "Groq - GPT OSS 20B",
-    "gemini-2.5-flash": "Gemini 2.5 Flash",
+    "gemini-3.5-flash-lite": "Gemini 3.5 Flash Lite",
 }
 
 selected_pretty = st.sidebar.selectbox(

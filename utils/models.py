@@ -41,9 +41,9 @@ MODEL_CONFIG = {
         "provider": "groq",
         "model": "groq/compound"
     },
-    "gemini-2.5-flash": {
+    "gemini-3.5-flash-lite": {
         "provider": "gemini",
-        "model": "gemini-2.5-flash"
+        "model": "gemini-3.5-flash-lite"
     },
 
 }

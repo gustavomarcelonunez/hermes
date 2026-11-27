@@ -1,3 +1,9 @@
+## 2026-11-27
+**Update:** Replaced deprecated Gemini 2.5 Flash with Google's recommended replacement, Gemini 3.5 Flash-Lite, ahead of the December 1, 2026 automatic API reroute. HERMES now supports the following Q&A models: GPT-4o-mini, GPT OSS 20B, GPT OSS 120B, and Gemini 3.5 Flash-Lite.
+
+## 2026-11-02
+**Info:** Google has deprecated Gemini 2.5 Flash, with automatic redirection to Gemini 3.5 Flash-Lite scheduled for December 1, 2026. Gemini 3.5 Flash-Lite is the officially recommended replacement and will be evaluated as a future Q&A model option.
+
 ## 2026-08-15
 **Update:** Replaced deprecated Groq models with recommended alternatives.
 Llama 3.1 8B Instant has been replaced by GPT OSS 20B (openai/gpt-oss-20b)
